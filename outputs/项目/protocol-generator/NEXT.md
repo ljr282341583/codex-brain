@@ -1,12 +1,14 @@
 # NEXT — protocol-generator
 
-最近更新 2026-11-28 22:47:08（Asia/Shanghai），Codex。
+最近更新 2026-11-28 23:11:42（Asia/Shanghai），Codex。
 
 ## 当前状态
 
 方案一 v5.10.2 已交付，项目公开仓库 main 已同步并核对远端。开发基线 600b5f37f896a7c92c963f82162f8f23dd715e1f，本轮最终提交 [4ff6b3f](https://github.com/ljr282341583/protocol-generator/commit/4ff6b3fd4f0371f33441b3c172b819040b2b731f)。
 
 保留原版界面。现在可在左侧新建和独立切换案件、归档与恢复、确认删除草稿。编辑过的条款受保护，文书输出前可定位核对，长条款可使用上下移及拖拽。
+
+本轮更新统一方案二为「授权码版（设备绑定）」。项目公开仓库 main 已核对至 [29662dd](https://github.com/ljr282341583/protocol-generator/commit/29662dd801d300d6cd3e18bb03b8ca3997898c0c)。V6.0、V6.2、V6.3 集中保存在 README 的「授权码版版本记录」。原 HTML 路径继续使用。
 
 ## 接手入口
 
